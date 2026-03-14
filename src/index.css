@@ -33,3 +33,7 @@
   --color-secondary-800: #00314A;
   --color-secondary-900: #001826;
 }
+
+body {
+  background-color: #F1F1F1;
+}
